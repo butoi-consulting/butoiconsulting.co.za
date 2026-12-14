@@ -262,3 +262,51 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media (max-width:359px){.bar .name{padding-right:112px;font-size:18px}}
 /* call preference note under the contact row (7 Dec) */
 .reach-note{margin:10px 0 0;font-size:14px;color:var(--muted)}
+
+/* ===== red and black theme (Dec 2026) ===== */
+:root{
+  --fog:#FAF8F5;      /* off-white reading background */
+  --ink:#111111;      /* black */
+  --muted:#4A4A4A;    /* body grey, 8.4:1 on off-white */
+  --field:#A3141C;    /* deep red accent, 7.4:1 on off-white */
+  --lime:#F3D9D7;     /* light red tint for diagram fills */
+  --flag:#111111;
+  --line:#E2DED9;
+  --red-dark:#F26B6B; /* red used on black, 6.4:1 */
+}
+::selection{background:#A3141C;color:#fff}
+/* black header with a red rule */
+.bar{background:var(--ink);color:#fff;border-bottom:4px solid var(--field)}
+.bar .name{color:#fff;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(18px,2vw,22px);font-weight:500}
+.bar .name b{font-weight:800;letter-spacing:.02em}
+.bar .name i{display:inline-block;width:.42em;height:.42em;background:var(--field);margin-left:.12em;vertical-align:baseline;font-style:normal}
+.bar .name:hover{color:#fff}
+.bar nav a{color:#C8C8C8}
+.bar nav a:hover{color:#fff;text-decoration-color:var(--red-dark)}
+.bar :focus-visible{outline-color:var(--red-dark)}
+.bar nav a.nav-rec{color:#F08A4B;background:rgba(226,98,27,.16)}
+.bar nav a.nav-rec:hover{color:#fff;background:#E2621B;text-decoration:none}
+/* buttons and accents */
+.primary{background:var(--field);color:#fff}
+.primary:hover{background:var(--ink);color:#fff}
+h2::after{content:"";display:block;width:44px;height:4px;background:var(--field);margin-top:14px}
+.contact h2::after{background:var(--red-dark)}
+.rec h2::after{display:none}
+.src rect{fill:#fff}
+.wire.out{stroke:var(--field)}
+.hub{fill:var(--field);stroke:var(--ink)}
+.bar2{fill:var(--ink)}
+.dot{fill:var(--field)}
+/* black contact block */
+.contact{background:var(--ink);border-top:6px solid var(--field)}
+.contact p{color:#C8C8C8}
+.mail{color:#fff;text-decoration-color:var(--red-dark)}
+.mail:hover{color:var(--red-dark);text-decoration-color:var(--red-dark)}
+.elsewhere a:hover{color:var(--red-dark)}
+.contact :focus-visible{outline-color:var(--red-dark)}
+.foot{color:#8A8A8A!important}
+
+.bar .name{display:inline-flex;align-items:center;gap:.6em}
+.bar .name .mk{display:block;width:30px;height:30px;flex:none}
+.bar .name span{white-space:nowrap}
+.bar .name i{display:none}
