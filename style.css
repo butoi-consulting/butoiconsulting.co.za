@@ -310,3 +310,5 @@ h2::after{content:"";display:block;width:44px;height:4px;background:var(--field)
 .bar .name .mk{display:block;width:30px;height:30px;flex:none}
 .bar .name span{white-space:nowrap}
 .bar .name i{display:none}
+/* phones (15 Dec): let the name wrap to two lines beside the Recommended tag, so they never overlap */
+@media (max-width:560px){.bar .name span{white-space:normal}.bar .name{align-items:center}}
