@@ -11,14 +11,13 @@
 <meta property="og:title" content="Contact Michael Gildenhuys Butoi">
 <meta property="og:description" content="Software developer & IT consultant. WhatsApp, call or save my number in one tap.">
 <meta property="og:image" content="https://butoiconsulting.co.za/michael.jpg">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--fog:#FAF8F5;--ink:#111111;--muted:#4A4A4A;--blue:#A3141C;--line:#E2DED9;--wa:#128C4B;--red:#A3141C}
 *{box-sizing:border-box}
-html{color-scheme:light}
 body{margin:0;background:var(--fog);color:var(--ink);font:400 17px/1.5 "Inter","Segoe UI",system-ui,sans-serif;-webkit-text-size-adjust:100%}
 main{max-width:460px;margin:0 auto;padding:28px 18px 40px}
 .top{display:flex;align-items:center;gap:16px;margin-bottom:22px}
@@ -47,6 +46,17 @@ h1{margin:0;font-size:26px;line-height:1.15;font-weight:700;letter-spacing:-.02e
 .btn.save{background:var(--red);border-color:var(--red)}
 .btn.save small{color:#F6DCDA}
 .btn:hover{border-color:var(--ink)}
+/* Option A, full dark (15 Dec), matching the main site */
+:root{--fog:#0E0E0E;--ink:#F2EFEA;--muted:#B5B0AA;--line:#2C2C2C;--wa:#0F7D43}
+html{color-scheme:dark}
+.btn{background:#181818;border-color:#2C2C2C;color:#F2EFEA}
+.btn:hover{border-color:#F2EFEA}
+.btn.save{color:#fff}
+.brand{background:#000;color:#fff}
+.more a{color:#F2EFEA;text-decoration-color:#F05A5E}
+.btn:focus-visible{outline-color:#F05A5E}
+.top img{box-shadow:none}
+::selection{background:#A3141C;color:#fff}
 </style>
 </head>
 <body>
