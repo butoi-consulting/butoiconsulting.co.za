@@ -326,3 +326,6 @@ body{background:#0E0E0E;color:#F2EFEA}
 .num{color:#F05A5E}
 .contact{background:#000}
 ::selection{background:#A3141C;color:#fff}
+.contact{color:#F2EFEA}
+.contact h2{color:#F2EFEA}
+.mail{color:#F05A5E;text-decoration-color:#F05A5E;word-break:normal;overflow-wrap:anywhere;font-size:clamp(1.05rem,5vw,3rem)}
