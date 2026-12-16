@@ -256,6 +256,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .reach a:hover{border-color:var(--ink)}
 .reach svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .reach a.wa svg{color:#128C3E}
+.reach svg.wa-mark{fill:currentColor;stroke:none}
 @media (prefers-reduced-motion:reduce){.reach a{transition:none}}
 @media (max-width:359px){.reach{font-size:13.5px;gap:6px}.reach a{padding:9px 9px;gap:6px}}/* full name in the header (7 Dec): on phones the name wraps beside the Recommended tag instead of running under it */
 @media (max-width:560px){.bar .name{padding-right:132px;font-size:21px;line-height:1.15}}
@@ -320,6 +321,7 @@ body{background:#0E0E0E;color:#F2EFEA}
 .primary{background:#A3141C;color:#fff}.primary:hover{background:#fff;color:#111}
 .me-fig{background:#1A1A1A;border-color:#2C2C2C;box-shadow:none}
 .reach a{background:#181818;color:#F2EFEA;border-color:#2C2C2C}
+.reach a.wa svg{color:#25D366}
 .src rect,.report > rect:first-child{fill:#181818}
 .hub{fill:#A3141C;stroke:#F2EFEA}
 .wire,.wire.out{stroke:#F05A5E}
